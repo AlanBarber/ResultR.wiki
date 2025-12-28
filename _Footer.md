@@ -1,3 +1,3 @@
 ---
 
-Built with ❤️ for clean, maintainable C# applications.
+Built with ❤️ for the C# / DotNet community.
