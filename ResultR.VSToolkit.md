@@ -28,9 +28,9 @@ Supercharge your ResultR development workflow with instant navigation from reque
 
 Instantly navigate from any `IRequest` or `IRequest<T>` type to its corresponding handler implementation.
 
-#### How to Use
+<img width="960" height="517" alt="go-to-handler-context-menu" src="https://github.com/user-attachments/assets/3738d071-04d7-4c98-aa15-c49e3ce8915d" />
 
-![Go to Handler Context Menu](images/go-to-handler-context-menu.png)
+#### How to Use
 
 1. Place your cursor on any `IRequest` type (variable, parameter, or class definition)
 2. Use one of these methods:
@@ -46,8 +46,6 @@ The toolkit searches your entire solution for handlers that implement:
 It works across projects, so your handler can be in a completely different assembly.
 
 #### Example
-
-![Go to Handler Demo](images/go-to-handler-demo.gif)
 
 ```csharp
 // Place cursor on HelloWorldRequest and press Ctrl+R, Ctrl+H
@@ -71,18 +69,16 @@ public class HelloWorldHandler : IRequestHandler<HelloWorldRequest>
 
 Quickly create new request and handler classes with proper namespaces and structure.
 
+<img width="960" height="517" alt="add-request-handler-menu" src="https://github.com/user-attachments/assets/6dc82603-3ef1-4838-91a1-eb85007b7a74" />
+
+<img width="960" height="517" alt="create-request-handler-dialog" src="https://github.com/user-attachments/assets/063ced0f-c406-4df4-8702-b6819fa09578" />
+
 #### How to Use
 
 1. In **Solution Explorer**, right-click on a project or folder
 2. Select **Add** → **ResultR Request / Handler...**
 3. Enter the request name (e.g., "HelloWorld")
 4. Click **Create**
-
-![Add Request Handler Menu](images/add-request-handler-menu.png)
-
-![Create Request Handler Dialog](images/create-request-handler-dialog.png)
-
-![Scaffold Demo](images/scaffold-demo.gif)
 
 #### What Gets Generated
 
