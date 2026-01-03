@@ -31,6 +31,8 @@ The extension is also available on [Open VSX](https://open-vsx.org) for VS Code 
 
 Instantly navigate from any `IRequest` or `IRequest<T>` type to its corresponding handler implementation.
 
+<img width="960" height="517" alt="go-to-handler-context-menu" src="https://github.com/user-attachments/assets/25e8e1b9-117a-465f-a47b-12ccf237153c" />
+
 #### How to Use
 
 1. Place your cursor on any `IRequest` type (variable, parameter, or class definition)
@@ -70,6 +72,10 @@ public class HelloWorldHandler : IRequestHandler<HelloWorldRequest>
 ### Scaffold Request/Handler Pairs
 
 Quickly create new request and handler classes with proper namespaces and structure.
+
+<img width="960" height="517" alt="add-request-handler-menu" src="https://github.com/user-attachments/assets/46f52517-6b17-4da2-b8f7-be13e8bd8c47" />
+
+<img width="960" height="517" alt="create-request-handler-dialog" src="https://github.com/user-attachments/assets/95e5151d-562a-44d2-8260-3a39e5420ddd" />
 
 #### How to Use
 
