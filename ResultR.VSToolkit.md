@@ -144,5 +144,3 @@ The "ResultR Request / Handler..." menu item only appears when you right-click o
 - [ResultR on NuGet](https://www.nuget.org/packages/ResultR)
 - [ResultR.Validation on NuGet](https://www.nuget.org/packages/ResultR.Validation)
 - [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AlanBarber.ResultR-VSToolkit)
-- [GitHub Repository](https://github.com/AlanBarber/ResultR)
-- [Report Issues](https://github.com/AlanBarber/ResultR/issues)
